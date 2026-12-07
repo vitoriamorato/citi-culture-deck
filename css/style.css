@@ -177,19 +177,18 @@ textarea:focus-visible {
 
     padding: 100px 12%;
 
-    background:
+        background:
         radial-gradient(
             circle at 85% 25%,
             rgba(0, 200, 117, 0.13),
             transparent 30%
         ),
-        linear-gradient(
-            135deg,
-            #F7F8F5 0%,
-            #FFFFFF 55%,
-            #E8F7EE 100%
+        radial-gradient(
+            ellipse 70% 80% at 25% 50%,
+            rgba(247, 248, 245, 0.92) 0%,
+            rgba(247, 248, 245, 0.75) 45%,
+            transparent 100%
         );
-}
 
 .hero::after {
     content: "";

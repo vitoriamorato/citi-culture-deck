@@ -1,16 +1,16 @@
 # citi-culture-deck
 
-# CITi Culture Deck 2027 💚
+# CITi Culture Deck 2027 
 
 Um espaço interativo de apresentação da cultura, dos valores, das pessoas e da experiência de fazer parte do CITi.
 
 O Culture Deck 2027 foi desenvolvido para aproximar os membros da empresa, facilitar o acesso às informações institucionais e tornar a experiência de integração mais dinâmica, visual e participativa.
 
-## 🎯 Objetivo do projeto
+##  Objetivo do projeto
 
 Apresentar a cultura organizacional do CITi de maneira acessível, interativa e envolvente, reunindo informações importantes em um único ambiente digital.
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 ### 1. Valores
 Apresentação dos valores que orientam a cultura e o comportamento dentro do CITi.
@@ -27,7 +27,7 @@ Experiência interativa com desafios e situações relacionadas à vivência no 
 ### 5. Calendário
 Agenda interativa para visualizar eventos e atividades, com funcionalidades de filtragem e cadastro de eventos.
 
-## 🛠️ Tecnologias utilizadas
+## Tecnologias utilizadas
 
 - HTML5: estrutura do site.
 - CSS3: identidade visual, estilização, animações e responsividade.
@@ -35,7 +35,7 @@ Agenda interativa para visualizar eventos e atividades, com funcionalidades de f
 - LocalStorage: armazenamento local de informações e progresso.
 - Git e GitHub: versionamento e armazenamento do código.
 
-## 📁 Estrutura do projeto
+##  Estrutura do projeto
 
 ```text
 citi-culture-deck/
@@ -64,7 +64,7 @@ citi-culture-deck/
 3. Abra o arquivo `index.html` com a extensão Live Server.
 4. O site será exibido no navegador.
 
-## 🧩 Organização do código
+##  Organização do código
 
 - `index.html`: estrutura e organização das seções.
 - `css/style.css`: identidade visual, layout, cores, animações e responsividade.
@@ -73,11 +73,11 @@ citi-culture-deck/
 - `js/quest.js`: lógica dos desafios do Culture Quest.
 - `js/waves.js`: implementação visual das ondas animadas.
 
-## 📌 Observações
+##  Observações
 
 O projeto está em desenvolvimento. Novas funcionalidades, melhorias visuais e ajustes poderão ser incorporados ao longo da construção do Culture Deck 2027.
 
 ---
 
 **CITi Culture Deck 2027**  
-Tecnologia, cultura e pertencimento. 💚
+Tecnologia, cultura e pertencimento. 

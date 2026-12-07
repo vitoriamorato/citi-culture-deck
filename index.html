@@ -1,0 +1,812 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CITi Culture Deck 2027</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<canvas id="waves-background" aria-hidden="true"></canvas>
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+        <a href="#" class="logo">CITi<span>.</span></a>
+
+        <nav class="menu">
+            <a href="#valores">Nossos valores</a>
+            <a href="#porquinho">Porquinho</a>
+            <a href="#wiki">CITi Wiki</a>
+            <a href="#quest">Culture Quest</a>
+            <a href="#calendar">CITi Calendar</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ABERTURA -->
+        <section class="hero">
+            <span class="etiqueta">CULTURE DECK · 2027</span>
+
+            <h1>
+                Conheça a cultura que
+                <span>construímos juntos.</span>
+            </h1>
+
+            <p>
+                Mais do que conhecer nossos valores,
+                descubra as pessoas, experiências e ideias
+                que fazem parte do CITi.
+            </p>
+
+            <a href="#valores" class="botao">
+                Explore nossa cultura →
+            </a>
+        </section>
+
+
+        <!-- VALORES -->
+        <section class="valores" id="valores">
+
+            <div class="introducao-valores">
+                <span class="etiqueta">NOSSA ESSÊNCIA</span>
+
+                <h2>
+                    O que nos move
+                    <span>todos os dias.</span>
+                </h2>
+
+                <p>
+                    Nossa cultura é construída pelas atitudes,
+                    escolhas e experiências de cada pessoa.
+                </p>
+            </div>
+
+            <div class="grade-valores">
+
+                <article class="card-valor">
+                    <span class="numero">01</span>
+                    <h3>Obcecados por Vencer</h3>
+                    <p>
+                        Temos ambição, buscamos desafios e
+                        trabalhamos para alcançar grandes resultados.
+                    </p>
+                </article>
+
+                <article class="card-valor">
+                    <span class="numero">02</span>
+                    <h3>Obcecados por Entregar</h3>
+                    <p>
+                        Transformamos ideias em soluções e
+                        geramos valor para quem confia em nós.
+                    </p>
+                </article>
+
+                <article class="card-valor">
+                    <span class="numero">03</span>
+                    <h3>Obcecados por Aprender</h3>
+                    <p>
+                        Aprendemos continuamente, compartilhamos
+                        conhecimentos e evoluímos juntos.
+                    </p>
+                </article>
+
+                <article class="card-valor">
+                    <span class="numero">04</span>
+                    <h3>Eu sou o CITi, o CITi sou eu</h3>
+                    <p>
+                        Cada pessoa tem responsabilidade na
+                        construção da nossa cultura e identidade.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- PORQUINHO -->
+        <section class="porquinho" id="porquinho">
+
+            <div class="conteudo-porquinho">
+                <span class="etiqueta">NOSSO JEITO DE SER</span>
+
+                <h2>
+                    Mais que uma mascote,
+                    <span>um símbolo de pertencimento.</span>
+                </h2>
+
+                <p>
+                    O Porquinho representa a identidade que construímos
+                    juntos. Ele carrega um pouco de cada pessoa que
+                    faz parte do CITi.
+                </p>
+            </div>
+
+<div class="imagem-porquinho elemento-porquinho">
+    <div class="brilho-porquinho"></div>
+    <span class="icone-porquinho">🐷</span>
+    <span class="detalhe-porquinho detalhe-1"></span>
+    <span class="detalhe-porquinho detalhe-2"></span>
+    <span class="detalhe-porquinho detalhe-3"></span>
+</div>
+
+                >
+            </div>
+
+        </section>
+
+
+        <!-- CITi WIKI -->
+        <section class="wiki" id="wiki">
+
+            <div class="introducao-wiki">
+                <span class="etiqueta">CITi WIKI · CONHECER</span>
+
+                <h2>
+                    O conhecimento que
+                    <span>compartilhamos.</span>
+                </h2>
+
+                <p>
+                    Consulte conteúdos, orientações e aprendizados
+                    para entender melhor nossa cultura e encontrar
+                    caminhos para o dia a dia.
+                </p>
+            </div>
+
+            <!-- BUSCA E FILTROS -->
+            <div class="controles-wiki">
+
+                <input
+                    type="search"
+                    id="busca-wiki"
+                    placeholder="Buscar um conhecimento..."
+                >
+
+                <select id="filtro-wiki">
+                    <option value="todos">Todas as categorias</option>
+                    <option value="conhecendo">Conhecendo o CITi</option>
+                    <option value="valores">Nossos valores</option>
+                    <option value="colaboracao">Trabalhando juntos</option>
+                    <option value="aprendizado">Aprendizado e inovação</option>
+                    <option value="projetos">Projetos e clientes</option>
+                    <option value="feedback">Feedback e relações</option>
+                </select>
+
+            </div>
+
+            <!-- CATEGORIAS -->
+            <div class="categorias-wiki">
+
+                <button class="categoria-wiki ativa" data-categoria="todos">
+                    Todos
+                </button>
+
+                <button class="categoria-wiki" data-categoria="conhecendo">
+                    Conhecendo o CITi
+                </button>
+
+                <button class="categoria-wiki" data-categoria="valores">
+                    Nossos valores
+                </button>
+
+                <button class="categoria-wiki" data-categoria="colaboracao">
+                    Trabalhando juntos
+                </button>
+
+                <button class="categoria-wiki" data-categoria="aprendizado">
+                    Aprendizado e inovação
+                </button>
+
+                <button class="categoria-wiki" data-categoria="projetos">
+                    Projetos e clientes
+                </button>
+
+                <button class="categoria-wiki" data-categoria="feedback">
+                    Feedback e relações
+                </button>
+
+            </div>
+
+            <!-- ARTIGOS -->
+            <div class="lista-artigos-wiki" id="lista-artigos-wiki">
+
+                <article class="card-artigo-wiki" data-categoria="colaboracao">
+
+                    <span class="etiqueta">TRABALHANDO JUNTOS</span>
+
+                    <h3>O que significa colaborar além da minha área?</h3>
+
+                    <p>
+                        Entenda como a troca entre diferentes perspectivas
+                        pode fortalecer o trabalho coletivo.
+                    </p>
+
+                    <button class="abrir-artigo-wiki" data-artigo="colaborar">
+                        Ler artigo →
+                    </button>
+
+                </article>
+
+                <article class="card-artigo-wiki" data-categoria="feedback">
+
+                    <span class="etiqueta">FEEDBACK E RELAÇÕES</span>
+
+                    <h3>Como transformar feedback em aprendizado?</h3>
+
+                    <p>
+                        Descubra como receber, oferecer e utilizar feedback
+                        para construir desenvolvimento.
+                    </p>
+
+                    <button class="abrir-artigo-wiki" data-artigo="feedback">
+                        Ler artigo →
+                    </button>
+
+                </article>
+
+                <article class="card-artigo-wiki" data-categoria="aprendizado">
+
+                    <span class="etiqueta">APRENDIZADO E INOVAÇÃO</span>
+
+                    <h3>Inteligência artificial: aprender é responsabilidade de todos</h3>
+
+                    <p>
+                        Reflita sobre o uso consciente da tecnologia,
+                        o pensamento crítico e a responsabilidade.
+                    </p>
+
+                    <button class="abrir-artigo-wiki" data-artigo="ia">
+                        Ler artigo →
+                    </button>
+
+                </article>
+
+            </div>
+
+            <p id="mensagem-wiki" class="mensagem-wiki" hidden>
+                Nenhum artigo encontrado. Tente outra busca ou categoria.
+            </p>
+
+            <!-- MODAL DO ARTIGO -->
+            <div class="modal-evento" id="modal-artigo-wiki">
+
+                <div class="conteudo-modal">
+
+                    <button
+                        class="fechar-modal"
+                        id="fechar-artigo-wiki"
+                        type="button"
+                    >×</button>
+
+                    <span class="etiqueta" id="categoria-artigo-wiki">
+                        CITi WIKI
+                    </span>
+
+                    <h3 id="titulo-artigo-wiki"></h3>
+
+                    <div id="conteudo-artigo-wiki"></div>
+
+                    <button
+                        type="button"
+                        class="botao-principal"
+                        id="ir-quest-artigo"
+                    >
+                        Experimentar no Culture Quest →
+                    </button>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- CULTURE QUEST -->
+        <section class="quest" id="quest">
+
+            <div class="introducao-quest">
+
+                <span class="etiqueta">CULTURE QUEST · EXPERIMENTAR</span>
+
+                <h2>
+                    Conheça nossa cultura.
+                    <span>Coloque em prática.</span>
+                </h2>
+
+                <p>
+                    Uma jornada interativa para conhecer nossos valores
+                    e descobrir como eles aparecem nas situações do dia a dia.
+                </p>
+
+            </div>
+
+            <!-- PROGRESSO -->
+            <div class="progresso-quest">
+
+                <div class="cabecalho-progresso">
+                    <span class="numero-quest">SUA JORNADA</span>
+                    <strong id="texto-progresso-quest">
+                        0 de 6 etapas concluídas
+                    </strong>
+                </div>
+
+                <progress id="progresso-quest" value="0" max="6"></progress>
+
+            </div>
+
+            <!-- ETAPAS -->
+            <div class="grade-quest">
+
+                <article class="card-quest" data-etapa="0">
+                    <span class="numero">01</span>
+                    <span class="etiqueta">PRIMEIROS PASSOS</span>
+                    <h3>Conhecendo o CITi</h3>
+                    <p>
+                        Descubra como começar a construir seu lugar
+                        na comunidade.
+                    </p>
+                    <span class="status-quest">Não iniciado</span>
+                    <button class="iniciar-desafio" data-etapa="0" type="button">
+                        Começar desafio →
+                    </button>
+                </article>
+
+                <article class="card-quest" data-etapa="1">
+                    <span class="numero">02</span>
+                    <span class="etiqueta">VALOR 01</span>
+                    <h3>Obcecados por Vencer</h3>
+                    <p>
+                        Encare desafios e descubra como buscar
+                        grandes resultados em equipe.
+                    </p>
+                    <span class="status-quest">Não iniciado</span>
+                    <button class="iniciar-desafio" data-etapa="1" type="button">
+                        Começar desafio →
+                    </button>
+                </article>
+
+                <article class="card-quest" data-etapa="2">
+                    <span class="numero">03</span>
+                    <span class="etiqueta">VALOR 02</span>
+                    <h3>Obcecados por Entregar</h3>
+                    <p>
+                        Explore a responsabilidade e o compromisso
+                        com a qualidade.
+                    </p>
+                    <span class="status-quest">Não iniciado</span>
+                    <button class="iniciar-desafio" data-etapa="2" type="button">
+                        Começar desafio →
+                    </button>
+                </article>
+
+                <article class="card-quest" data-etapa="3">
+                    <span class="numero">04</span>
+                    <span class="etiqueta">VALOR 03</span>
+                    <h3>Obcecados por Aprender</h3>
+                    <p>
+                        Descubra como transformar experiências
+                        e feedbacks em evolução.
+                    </p>
+                    <span class="status-quest">Não iniciado</span>
+                    <button class="iniciar-desafio" data-etapa="3" type="button">
+                        Começar desafio →
+                    </button>
+                </article>
+
+                <article class="card-quest" data-etapa="4">
+                    <span class="numero">05</span>
+                    <span class="etiqueta">VALOR 04</span>
+                    <h3>Eu sou o CITi, o CITi sou eu</h3>
+                    <p>
+                        Entenda como cada pessoa participa
+                        da construção da cultura.
+                    </p>
+                    <span class="status-quest">Não iniciado</span>
+                    <button class="iniciar-desafio" data-etapa="4" type="button">
+                        Começar desafio →
+                    </button>
+                </article>
+
+                <article class="card-quest" data-etapa="5">
+                    <span class="numero">06</span>
+                    <span class="etiqueta">DESAFIO FINAL</span>
+                    <h3>Cultura em movimento</h3>
+                    <p>
+                        Reúna os aprendizados e coloque a cultura
+                        em prática.
+                    </p>
+                    <span class="status-quest">Não iniciado</span>
+                    <button class="iniciar-desafio" data-etapa="5" type="button">
+                        Começar desafio →
+                    </button>
+                </article>
+
+            </div>
+
+            <!-- PAINEL DO DESAFIO -->
+            <div id="painel-desafio-quest" hidden>
+
+                <div class="conteudo-desafio">
+
+                    <button
+                        id="fechar-desafio-quest"
+                        class="fechar-modal"
+                        type="button"
+                    >×</button>
+
+                    <span class="etiqueta" id="etiqueta-desafio">
+                        CULTURE QUEST
+                    </span>
+
+                    <h3 id="titulo-desafio"></h3>
+
+                    <p id="introducao-desafio"></p>
+
+                    <div class="situacao-quest">
+                        <span class="numero-quest">SITUAÇÃO</span>
+                        <p id="situacao-desafio"></p>
+                    </div>
+
+                    <div id="alternativas-desafio"></div>
+
+                    <div id="feedback-desafio" hidden>
+                        <span class="numero-quest">SEU FEEDBACK</span>
+                        <p id="texto-feedback-desafio"></p>
+                    </div>
+
+                    <button
+                        type="button"
+                        id="concluir-desafio"
+                        class="botao-principal"
+                    >
+                        Concluir etapa →
+                    </button>
+
+                </div>
+            </div>
+
+            <div class="links-quest">
+                <p>Quer aprofundar o que aprendeu?</p>
+                <a href="#wiki">Voltar à CITi Wiki →</a>
+            </div>
+
+        </section>
+
+
+        <!-- CITi CALENDAR -->
+        <section class="calendar" id="calendar">
+
+            <div class="introducao-calendar">
+
+                <span class="etiqueta">NOSSA AGENDA</span>
+
+                <h2>
+                    Acontece no CITi.
+                    <span>Viva cada momento.</span>
+                </h2>
+
+                <p>
+                    Acompanhe os eventos, encontros, aprendizados e conquistas
+                    que movimentam nossa comunidade. Sempre existe algo
+                    acontecendo por aqui.
+                </p>
+
+            </div>
+
+            <div class="agenda-destaque">
+
+                <div class="agenda-cabecalho">
+
+                    <div>
+                        <span class="numero-quest">CITi CALENDAR</span>
+                        <h3>Próximos acontecimentos</h3>
+                    </div>
+
+                    <div class="area-adicionar-evento">
+                        <button id="abrir-formulario-evento" type="button">
+                            + Adicionar evento
+                        </button>
+                    </div>
+
+                    <div class="controles-calendar">
+
+                        <div class="navegacao-meses">
+
+                            <button id="mes-anterior" type="button">←</button>
+
+                            <span id="mes-atual">Janeiro 2027</span>
+
+                            <button id="mes-proximo" type="button">→</button>
+
+                        </div>
+
+                        <select id="filtro-eventos">
+                            <option value="todos">Todas as categorias</option>
+                            <option value="integracao">Integração e pertencimento</option>
+                            <option value="aprendizado">Aprendizado e capacitação</option>
+                            <option value="pessoas">Pessoas e desenvolvimento</option>
+                            <option value="projetos">Projetos e conquistas</option>
+                            <option value="movimento">Movimento Empresa Júnior</option>
+                            <option value="celebracoes">Celebrações e momentos especiais</option>
+                        </select>
+
+                        <span class="status-evento">AGENDA ABERTA</span>
+
+                    </div>
+
+                </div>
+
+                <!-- EVENTOS -->
+                <div class="lista-eventos">
+
+                    <article
+                        class="evento"
+                        data-categoria="integracao"
+                        data-mes="0"
+                        data-ano="2027"
+                    >
+
+                        <div class="data-evento">
+                            <span>JAN</span>
+                            <strong>--</strong>
+                        </div>
+
+                        <div class="informacoes-evento">
+                            <span>INTEGRAÇÃO E PERTENCIMENTO</span>
+                            <h4>Encontro de integração</h4>
+                            <p>
+                                Um momento para conhecer pessoas e fortalecer conexões.
+                            </p>
+                        </div>
+
+                        <span class="seta-evento">→</span>
+
+                    </article>
+
+                    <article
+                        class="evento"
+                        data-categoria="aprendizado"
+                        data-mes="1"
+                        data-ano="2027"
+                    >
+
+                        <div class="data-evento">
+                            <span>FEV</span>
+                            <strong>--</strong>
+                        </div>
+
+                        <div class="informacoes-evento">
+                            <span>APRENDIZADO E CAPACITAÇÃO</span>
+                            <h4>Momento de aprendizado</h4>
+                            <p>
+                                Uma oportunidade para compartilhar conhecimentos.
+                            </p>
+                        </div>
+
+                        <span class="seta-evento">→</span>
+
+                    </article>
+
+                    <article
+                        class="evento"
+                        data-categoria="pessoas"
+                        data-mes="2"
+                        data-ano="2027"
+                    >
+
+                        <div class="data-evento">
+                            <span>MAR</span>
+                            <strong>--</strong>
+                        </div>
+
+                        <div class="informacoes-evento">
+                            <span>PESSOAS E DESENVOLVIMENTO</span>
+                            <h4>Encontro da comunidade</h4>
+                            <p>
+                                Um espaço para trocar experiências e celebrar pessoas.
+                            </p>
+                        </div>
+
+                        <span class="seta-evento">→</span>
+
+                    </article>
+
+                </div>
+
+                <p class="aviso-calendar">
+                    Eventos ilustrativos — datas e programações serão atualizadas.
+                </p>
+
+            </div>
+
+            <!-- DETALHES DO EVENTO -->
+            <div class="modal-evento" id="modal-evento">
+
+                <div class="conteudo-modal">
+
+                    <button
+                        class="fechar-modal"
+                        id="fechar-modal"
+                        type="button"
+                    >×</button>
+
+                    <span class="etiqueta">DETALHES DO EVENTO</span>
+
+                    <h3 id="modal-titulo">Nome do evento</h3>
+
+                    <p id="modal-categoria">Categoria</p>
+
+                    <p id="modal-descricao">Descrição do evento.</p>
+
+                    <div class="dados-modal">
+
+                        <p>
+                            <strong>Data:</strong>
+                            <span id="modal-data">A definir</span>
+                        </p>
+
+                        <p>
+                            <strong>Horário:</strong>
+                            <span id="modal-horario">A definir</span>
+                        </p>
+
+                        <p>
+                            <strong>Local:</strong>
+                            <span id="modal-local">A definir</span>
+                        </p>
+
+                        <p>
+                            <strong>Responsável:</strong>
+                            <span id="modal-responsavel">A definir</span>
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- FORMULÁRIO DE EVENTO -->
+            <div id="modal-cadastro-evento" class="modal-evento">
+
+                <div class="conteudo-modal">
+
+                    <button
+                        id="fechar-formulario-evento"
+                        class="fechar-modal"
+                        type="button"
+                    >×</button>
+
+                    <span id="modal-cadastro-categoria">CITi CALENDAR</span>
+
+                    <h3>Adicionar novo evento</h3>
+
+                    <p>
+                        Compartilhe um novo momento da comunidade CITi.
+                    </p>
+
+                    <form id="formulario-evento">
+
+                        <label for="novo-titulo">Nome do evento</label>
+                        <input
+                            type="text"
+                            id="novo-titulo"
+                            required
+                            placeholder="Ex.: Encontro de integração"
+                        >
+
+                        <label for="nova-descricao">Descrição</label>
+                        <textarea
+                            id="nova-descricao"
+                            required
+                            placeholder="Conte um pouco sobre o evento"
+                        ></textarea>
+
+                        <label for="nova-data">Data</label>
+                        <input type="date" id="nova-data" required>
+
+                        <label for="novo-horario">Horário</label>
+                        <input type="time" id="novo-horario">
+
+                        <label for="nova-categoria">Categoria</label>
+                        <select id="nova-categoria" required>
+
+                            <option value="">Selecione uma categoria</option>
+
+                            <option value="integracao">
+                                Integração e pertencimento
+                            </option>
+
+                            <option value="aprendizado">
+                                Aprendizado e capacitação
+                            </option>
+
+                            <option value="pessoas">
+                                Pessoas e desenvolvimento
+                            </option>
+
+                            <option value="projetos">
+                                Projetos e conquistas
+                            </option>
+
+                            <option value="movimento">
+                                Movimento Empresa Júnior
+                            </option>
+
+                            <option value="celebracoes">
+                                Celebrações e momentos especiais
+                            </option>
+
+                        </select>
+
+                        <label for="novo-local">Local</label>
+                        <input
+                            type="text"
+                            id="novo-local"
+                            placeholder="Onde acontecerá?"
+                        >
+
+                        <label for="novo-responsavel">Responsável</label>
+                        <input
+                            type="text"
+                            id="novo-responsavel"
+                            placeholder="Quem está organizando?"
+                        >
+
+                        <button type="submit" class="botao-principal">
+                            Salvar evento
+                        </button>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+
+        <div class="conteudo-rodape">
+
+            <div class="marca-rodape">
+                <a href="#" class="logo">CITi<span>.</span></a>
+
+                <p>
+                    Cultura que conecta pessoas, transforma experiências
+                    e constrói o futuro.
+                </p>
+            </div>
+
+            <div class="links-rodape">
+                <h3>Explore</h3>
+
+                <a href="#valores">Nossos valores</a>
+                <a href="#porquinho">Nosso Porquinho</a>
+                <a href="#wiki">CITi Wiki</a>
+                <a href="#quest">Culture Quest</a>
+                <a href="#calendar">CITi Calendar</a>
+            </div>
+
+        </div>
+
+        <div class="final-rodape">
+            <p>Culture Deck CITi 2027 · Feito com cultura e conexão.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/wiki.js"></script>
+    <script src="js/quest.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/waves.js"></script>
+
+</body>
+</html>

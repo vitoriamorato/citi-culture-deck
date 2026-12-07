@@ -482,3 +482,143 @@ void main() {
         console.warn("WebGL não está disponível neste navegador.");
     }
 }
+
+diff --git a/css/style.css b/css/style.css
+index 3db1ad2..9ff1e3c 100644
+--- a/css/style.css
++++ b/css/style.css
+@@ -28,7 +28,7 @@ body {
+ }
+ 
+ /* Mantém todo o conteúdo acima das ondas */
+-body > *:not(#waves-background) {
++body > :where(*:not(#waves-background)) {
+     position: relative;
+     z-index: 1;
+ }
+@@ -183,11 +183,11 @@ textarea:focus-visible {
+             rgba(0, 200, 117, 0.13),
+             transparent 30%
+         ),
+-        linear-gradient(
+-            135deg,
+-            #F7F8F5 0%,
+-            #FFFFFF 55%,
+-            #E8F7EE 100%
++        radial-gradient(
++            ellipse 70% 80% at 25% 50%,
++            rgba(247, 248, 245, 0.92) 0%,
++            rgba(247, 248, 245, 0.75) 45%,
++            transparent 100%
+         );
+ }
+ 
+@@ -283,7 +283,7 @@ textarea:focus-visible {
+ 
+ .valores {
+     padding: 100px 12%;
+-    background: var(--branco);
++    background: transparent;
+ }
+ 
+ .introducao-valores {
+@@ -510,7 +510,7 @@ textarea:focus-visible {
+ 
+ .wiki {
+     padding: 100px 12%;
+-    background: var(--branco);
++    background: transparent;
+ }
+ 
+ .introducao-wiki {
+@@ -1135,7 +1135,7 @@ textarea:focus-visible {
+ 
+ .calendar {
+     padding: 100px 12%;
+-    background: var(--branco);
++    background: transparent;
+ }
+ 
+ .introducao-calendar {
+@@ -1767,3 +1767,38 @@ textarea:focus-visible {
+     }
+ 
+ }
++
++
++/* =====================================================
++   LEGIBILIDADE SOBRE O FUNDO ANIMADO
++   Painéis claros e translúcidos atrás dos blocos de texto
++===================================================== */
++
++.introducao-valores,
++.introducao-wiki,
++.introducao-calendar,
++.conteudo-porquinho {
++    padding: 28px 32px;
++    background: rgba(255, 255, 255, 0.82);
++    backdrop-filter: blur(8px);
++    -webkit-backdrop-filter: blur(8px);
++    border: 1px solid rgba(227, 234, 229, 0.9);
++    border-radius: 18px;
++}
++
++.hero p,
++.introducao-valores p,
++.introducao-wiki p,
++.introducao-calendar p,
++.conteudo-porquinho p {
++    color: #3F4741;
++}
++
++@media (max-width: 700px) {
++    .introducao-valores,
++    .introducao-wiki,
++    .introducao-calendar,
++    .conteudo-porquinho {
++        padding: 22px 20px;
++    }
++}
+diff --git a/js/waves.js b/js/waves.js
+index 5509bf5..f2e3e0d 100644
+--- a/js/waves.js
++++ b/js/waves.js
+@@ -448,14 +448,36 @@ void main() {
+                     gl.uniform4f(uSurface, 1.54, 1.16, 0.00, 1.00);
+                     gl.uniform4f(uFinish, 0.00, 0.21, 0.002, 0.10);
+                     gl.uniform4f(uTransform, 4012.0, 5.65, 0.12, 0.0);
+-                    gl.uniform4f(uSpace, 0.11, -0.19, 0.0, 0.0);
+-                    gl.uniform4f(uCursor, 0.0, 2.0, 0.65, 0.46);
++                    // suaviza o movimento do cursor; presença cai devagar quando parado
++                    alvo.presenca *= 0.995;
++                    atual.x += (alvo.x - atual.x) * 0.08;
++                    atual.y += (alvo.y - atual.y) * 0.08;
++                    atual.presenca += (alvo.presenca - atual.presenca) * 0.06;
++
++                    gl.uniform4f(uSpace, 0.11, -0.19, atual.x, atual.y);
++                    // efeito 3 = ondulação; presença 0..1 controla a intensidade
++                    gl.uniform4f(uCursor, atual.presenca, 3.0, 0.9, 0.6);
+ 
+                     gl.drawArrays(gl.TRIANGLES, 0, 3);
+ 
+                     requestAnimationFrame(desenhar);
+                 }
+ 
++                // Interação com o mouse/toque: o efeito (ondulação) segue o cursor
++                // com suavização e some aos poucos quando o cursor para.
++                const alvo = { x: 0, y: 0, presenca: 0 };
++                const atual = { x: 0, y: 0, presenca: 0 };
++
++                function moverPonteiro(evento) {
++                    alvo.x = (evento.clientX / window.innerWidth) * 2 - 1;
++                    alvo.y = 1 - (evento.clientY / window.innerHeight) * 2;
++                    alvo.presenca = 1;
++                }
++
++                window.addEventListener("pointermove", moverPonteiro, { passive: true });
++                window.addEventListener("pointerdown", moverPonteiro, { passive: true });
++                document.addEventListener("pointerleave", () => { alvo.presenca = 0; });
++
+                 let animacaoAtiva = false;
+ 
+                 function iniciarAnimacao() {

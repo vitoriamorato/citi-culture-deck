@@ -28,7 +28,7 @@ body {
 }
 
 /* Mantém todo o conteúdo acima das ondas */
-body > *:not(#waves-background) {
+body > :where(*:not(#waves-background)) {
     position: relative;
     z-index: 1;
 }

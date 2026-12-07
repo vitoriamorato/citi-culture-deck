@@ -1765,4 +1765,35 @@ textarea:focus-visible {
         transition-duration: 0.01ms !important;
     }
 
+/* =====================================================
+   LEGIBILIDADE SOBRE O FUNDO ANIMADO
+===================================================== */
+
+.introducao-valores,
+.introducao-wiki,
+.introducao-calendar,
+.conteudo-porquinho {
+    padding: 28px 32px;
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(227, 234, 229, 0.9);
+    border-radius: 18px;
+}
+
+.hero p,
+.introducao-valores p,
+.introducao-wiki p,
+.introducao-calendar p,
+.conteudo-porquinho p {
+    color: #3F4741;
+}
+
+@media (max-width: 700px) {
+    .introducao-valores,
+    .introducao-wiki,
+    .introducao-calendar,
+    .conteudo-porquinho {
+        padding: 22px 20px;
+    }
 }

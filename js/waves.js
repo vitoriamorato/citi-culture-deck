@@ -622,3 +622,7 @@ index 5509bf5..f2e3e0d 100644
                  let animacaoAtiva = false;
  
                  function iniciarAnimacao() {
+
+                     git add .
+git commit -m "Adiciona fundo animado em shader verde"
+git push
